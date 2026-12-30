@@ -2,6 +2,10 @@
   <img src="/github-metrics.svg" alt="Metrics">
 </picture>
 
+<picture>
+  <img src="/metrics.plugin.steam.svg" alt="Steam">
+</picture>
+
 # Greetings! :-)
 
 I'm **Matas Aleksas** (he/him), a Computer Science student at **UNH**. I'm interested in **software engineering**, **motorsports**, **video games**, **working out**, and some other stuff. 
